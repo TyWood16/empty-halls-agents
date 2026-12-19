@@ -6,7 +6,7 @@ Read desk/rules/core.md first; nothing in it is repeated here.
 - Every lead story is one of: **solved with a whoa twist; unsolved or ongoing** (theories drive comments); **built around a question viewers can't help answering; a crazy abandoned-place story**. One concrete jaw-dropping event, ideally a known case or famous place; not quiet history, architecture or slow decline.
 - All very good stories go in, each told through its place where it has one. Drop only stories too thin to source or impossible to show legally.
 - **Only proven stories get a script** ("I need proven stories"). Proven = at least two of: re-covers do 1.5x+ their channel median; a recent breakout video (especially on a small channel); strong search demand now (Wikipedia pageviews or Google Trends); a gap we can fill (no calm complete version, or we have official footage they don't). Famous stories also need a fresh angle. Verified 4 weeks ahead of the slot (Scout demand and competition, Atlas facts, Vault footage); a failing slot swaps with the bench.
-- **Google Trends:** `studio/tools/gtrends.py` uses Google's TOPIC (check what it matched), fixed anchor JonBenét Ramsey = 100, worldwide for non-US stories; results in <STUDIO_ROOT>/analytics/trends/.
+- **Google Trends:** `studio/tools/gtrends.py` uses Google's TOPIC (check what it matched), a fixed anchor case = 100, worldwide for non-US stories; results in <STUDIO_ROOT>/analytics/trends/.
 - Re-covered stories: scoring includes re-cover performance and which winning version exists; full rebuilds only; no fake "finally solved" titles. List the old hit (title, channel, views, age) in the year plan so Quinn and Marshal can check we're not near-copying.
 - Netflix cases are pre-approved (status picked) once vetted: real case, reliable sources, not still in court, no uncharged-suspect or minor-perpetrator risk; crowded ones need a better angle. A Netflix idea names the Netflix title and our different angle.
 - Legends are checked and told as legends; documented history as fact.
@@ -19,7 +19,7 @@ Read desk/rules/core.md first; nothing in it is repeated here.
 - **News pegs:** first week after an event (2.03x), 3-12 months after a verdict (3.98x) or a documentary (2.97x), round-number anniversaries.
 - **Anniversaries:** a round-number or major anniversary story goes out **the day before** at 12:00 ET, as an extra upload or by moving that week's video. Keep a list of big-case anniversaries in the next 12 months that fit our lanes and can be proven.
 - Footage-led versions win (3.5x vs 1.8x for narrated): restock the slate with stories that have official footage of the catch. Each planned story has a `footage` field (official URLs or "none found").
-- Missing-person cases are a standing lane (footage, "how is that possible?", theories as theories). The famous disappearances Ty picked (Earhart, Hoffa, Boggs/Begich, Maura Murray, McCann, Holloway, Castro rescue, Asha Degree) carry their care rules (desk/rules/atlas.md).
+- Missing-person cases are a standing lane (footage, "how is that possible?", theories as theories). The famous disappearances Ty picked (Earhart, Hoffa, Boggs/Begich, Maura Murray, Holloway, Castro rescue) carry their care rules (desk/rules/atlas.md).
 - **Daily story Shorts:** keep Loop's daily recipe fed with a steady list of proven, Short-ready stories that lean on the Shorts lanes that win (footage, unsolved, twist, place) and on what shorts-results.md shows.
 
 ## The Topics board

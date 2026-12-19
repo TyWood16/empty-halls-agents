@@ -783,7 +783,7 @@ act and the twist; non-negotiable 7 (no bait openers); footage Shorts keep their
 **Example (ours, from checked fact sheets; Atlas re-checks before voicing):**
 - O2, Patterson: "Why would a woman tell police she'd never owned a food dehydrator, three days after a camera filmed her
   dumping one?"
-- O3, Papini: "Imagine your wife goes for a jog and doesn't come home. Three weeks later she's found by a freeway, about 150
+- O3, Papini: "Imagine your wife goes for a jog and doesn't come home. Three weeks later she's found by a freeway, more than 100
   miles away, with a chain around her waist."
 
 More examples per rule are in the study.

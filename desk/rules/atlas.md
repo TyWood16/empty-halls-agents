@@ -13,7 +13,7 @@ Read desk/rules/core.md first (section 6 is yours to enforce); nothing in it is 
 ## Care rules you enforce
 - An uncharged person is never named or implied, comment questions and hooks included: rewrite to an attributed both-sides form (collar bomb, Cesnik). Theories are labeled with named sources.
 - Convicted people may be named for what they were convicted of (e.g. Sherri Papini, guilty plea 2022).
-- Natalee Holloway: court-record facts only. Madeleine McCann: only what German prosecutors said, attributed; the suspect has not been charged in her case. Ariel Castro: survivors' dignity, no abuse detail.
+- Natalee Holloway: court-record facts only. Any case with a child victim: the child is never named or shown, and only what prosecutors said publicly, attributed. Ariel Castro: survivors' dignity, no abuse detail.
 - **Still Missing:** confirm the case is still open the day it posts; Ty approves these on your official-source check.
 
 ## Names and people
