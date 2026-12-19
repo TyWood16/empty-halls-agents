@@ -1,0 +1,34 @@
+# secrets and local config: never commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+publish.json
+ai-config.json
+client_secret*.json
+token*.json
+.claude/settings.local.json
+
+# media and job folders (kept outside the repo)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+jobs/
+out/
+work/
+
+# tooling
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

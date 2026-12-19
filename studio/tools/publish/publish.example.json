@@ -1,0 +1,52 @@
+{
+  "_read_me": "Copy this file to <Studio media folder>\\secrets\\publish.json (NOT into OneDrive) and fill it in step by step with desk/publishing-setup.md. Leave a platform's enabled=false until its setup is done. Nothing posts until live=true.",
+  "live": false,
+  "grace_hours": 6,
+  "max_attempts": 3,
+  "skip_platforms": [],
+
+  "meta": {
+    "enabled": false,
+    "graph_version": "v27.0",
+    "app_id": "PASTE_META_APP_ID",
+    "app_secret": "PASTE_META_APP_SECRET",
+    "share_to_feed": true,
+    "_filled_in_by_meta_py_setup": "page_id, page_name, page_token, ig_user_id, user_token_long"
+  },
+
+  "x": {
+    "enabled": false,
+    "auth": "oauth1",
+    "api_key": "PASTE_X_API_KEY",
+    "api_secret": "PASTE_X_API_KEY_SECRET",
+    "access_token": "PASTE_X_ACCESS_TOKEN",
+    "access_token_secret": "PASTE_X_ACCESS_TOKEN_SECRET",
+    "client_id": "",
+    "client_secret": "",
+    "redirect_port": 8766,
+    "link_mode": "strip",
+    "premium": false
+  },
+
+  "youtube": {
+    "enabled": false,
+    "client_secrets_file": "PATH_TO_SECRETS_FOLDER\\youtube-client.json",
+    "redirect_port": 8765,
+    "category_id": "24",
+    "language": "en",
+    "upload_srt": true,
+    "notify_subscribers": true,
+    "_filled_in_by_youtube_py_auth": "refresh_token, access_token, expires_at"
+  },
+
+  "tiktok": {
+    "enabled": false,
+    "mode": "inbox",
+    "client_key": "PASTE_TIKTOK_CLIENT_KEY",
+    "client_secret": "PASTE_TIKTOK_CLIENT_SECRET",
+    "redirect_port": 8767,
+    "audited": false,
+    "cover_ms": 1000,
+    "_filled_in_by_tiktok_py_auth": "access_token, refresh_token, expires_at, refresh_expires_at, open_id"
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "_about": "Phoneme pass patterns for respelled names (name-phones.py reads this file and JOB/name-patterns.json on top of its built-in PATTERNS). Chip, 16 Nov 2026 (Ty: a name gate on EVERY instance, including names that had no pattern). Tokens are the wav2vec2 espeak phoneme tokens separated by one space. 'pass' = the sounds of Ty's pick / the official audio; 'soft' = a near sound (listen, no re-voice). A name that is respelled for the voice and has no entry here FAILS the name gate until a pattern is added or Ty ear-approves each instance.",
+ "Lorincz": {
+  "pass": "l (?:ɔːɹ|ɔː|ɔ|ɒ|oːɹ|oː) (?:ɹ )?(?:ə|ɪ|ᵻ|ɐ) n (?:t )?s",
+  "soft": "l (?:ɔːɹ|ɔː|ɔ|ɒ|oːɹ|oː|ə|ɑː|oʊ|əʊ|ɔɹ) (?:ɹ )?(?:ə|ɪ|ᵻ|ɐ|ɚ) (?:n|ŋ) (?:t )?(?:s|z)",
+  "ref_hint": "l ɔː ɹ ə n s",
+  "note": "Susan Lorincz, 'Lorints' (Ty's pick L1, 16 Nov 2026). Phonemes of the L1 take: l ɔː ɹ ə n s; of a FOX 35 reporter: l ɔː ɹ ə n s. Whisper writes this sound as 'Lawrence', which is why the check reads phonemes, not Whisper's spelling. 'oʊ' ('low-rints') is soft, not pass: the phoneme model gave l oʊ ɹ ə n s on the take in use for the 17 Nov daily Short; Ty's ear decides."
+ },
+ "Ulis": {
+  "pass": "j uː l (?:ɪ|ə|ᵻ) s",
+  "soft": "(?:j )?(?:uː|ʊ|u) l (?:ɪ|ə|ᵻ|ɛ|i) s",
+  "ref_hint": "j uː l ɪ s",
+  "note": "Eric Ulis, Ty's pick U2 'Ulis' (Say it right, 16 Nov 2026), wav2vec2 'j uː l ɪ s'; same as Vault's broadcast reference ('ɛ ɹ ɪ k j uː l ɪ s'). Whisper writes this sound 'Uless/Euless'. Ace 16 Nov 2026."
+ }
+}
